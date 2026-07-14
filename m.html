@@ -1,0 +1,66 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Manuuu!</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lora&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Lora,sans-serif;color:#3b3550;background:linear-gradient(135deg,#ffdff2,#eef2ff,#dff5ff,#f7e8ff);background-size:300% 300%;animation:bg 12s ease infinite}
+@keyframes bg{50%{background-position:100% 50%}}
+section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:24px}
+.card{background:#ffffffbb;backdrop-filter:blur(10px);padding:28px;border-radius:22px;box-shadow:0 12px 35px #0002;text-align:center;max-width:700px}
+h1,h2{font-family:"Cormorant Garamond",serif}h1{font-size:clamp(46px,9vw,72px)}
+.btn{background:linear-gradient(90deg,#92a8ff,#cda8ff);padding:13px 26px;border:none;border-radius:99px;color:#fff;cursor:pointer}
+#letters,#final,.modal{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;width:min(800px,100%)}
+.env{position:relative;height:150px;cursor:pointer}.base{position:absolute;inset:0;background:#ffeef7;border-radius:14px}
+.flap{position:absolute;left:0;right:0;top:0;height:74px;background:#dfe8ff;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:.5s}
+.heart{position:absolute;top:55px;left:50%;transform:translateX(-50%)}
+.paper{position:absolute;left:12px;right:12px;bottom:12px;height:105px;background:linear-gradient(#fff,#fffaf3),repeating-linear-gradient(45deg,#0001 0 2px,#fff0 2px 5px);border-radius:8px;padding:10px;transition:.5s}
+.env:hover .flap{transform:rotateX(180deg)}.env:hover .paper{transform:translateY(-18px)}
+.modal{position:fixed;inset:0;background:#0007;justify-content:center;align-items:center}
+.letter{background:#fffdf8;width:min(90vw,760px);max-height:85vh;overflow:auto;padding:30px;border-radius:16px}
+footer{text-align:center;font-size:13px;opacity:.8;margin-top:25px}
+</style></head><body>
+<section id="home"><div class="card"><div>A little surprise, made just for you🤍</div><h1>Happy Birthday,<br>Manuuu!❤️</h1><p><i>For one of the most beautiful souls I've ever known!</i></p><button class="btn" onclick="home.style.display='none';letters.style.display='flex'">Open</button></div></section>
+<section id="letters"><h2>For YOU!</h2><div class="grid">
+<div class="env" onclick="o(0)"><div class="base"></div><div class="flap"></div><div class="heart">🤍</div><div class="paper"><b>Envelope 1</b></div></div>
+<div class="env" onclick="o(1)"><div class="base"></div><div class="flap"></div><div class="heart">🤍</div><div class="paper"><b>Envelope 2</b></div></div>
+<div class="env" onclick="o(2)"><div class="base"></div><div class="flap"></div><div class="heart">🤍</div><div class="paper"><b>Envelope 3</b></div></div>
+</div><br><button class="btn" onclick="letters.style.display='none';home.style.display='flex'">← Go Back</button>
+<div id="last" style="display:none;margin-top:18px"><button class="btn" onclick="letters.style.display='none';final.style.display='flex'">♡ One Last Click</button></div>
+<footer>Made with<br>too much love,<br>too many unsent thoughts<br>and one grateful heart.<br><br>— Teju</footer></section>
+<div class="modal" id="m"><div class="letter"><div style="text-align:right;color:#777">14 July 2026</div><h2 id="tt"></h2><div id="bb"></div><br><button class="btn" onclick="m.style.display='none'">Close Letter</button></div></div>
+<section id="final"><div class="card"><h2>In every version of my life, I'd still choose you as my best friend.</h2><h1 style="font-size:48px">Happy Birthday, Sunshine. ♡</h1><p>Thank you for existing.</p><p><i>See you when we're 80.</i></p></div></section>
+<script>
+let seen=[0,0,0];
+let t=["Envelope 1","Envelope 2","Envelope 3"];
+let x=[`<p><b>Hi Manu,</b></p><p>Before you read anything else, I just want you to know one thing, you are genuinely one of my favourite people on this planet. Nijamga nijam it is. Whenever I think about the people who make my life better just by existing, you're always one of the first names that comes to my mind.
+
+Okkosari I wonder how we got so lucky. Out of all the random conversations, all the random people we meet in life, ours somehow turned into a bond that feels so natural. You're someone with whom silence is comfortable, conversations never feel forced and even the smallest moments somehow become memories.
+
+I also love how we are both so similar in the little things ante I mean music, random ga singing, spiritual, talking about absolutely anything, laughing at things that probably don't make sense to anyone else, always motivating each other, giving all our heart for friendships and also being treated the way we don't deserve, always planning out things with full motivation just to end up sleeping or procrastinating the next day and so many more. Asalu it all just happened so effortlessly. It never felt like we were trying to become close, we just did.
+And if I'm being honest, one of my favourite things about our friendship is how peaceful it feels. There's no pressure to be perfect, no pretending, no fear of being judged, no pressure to talk everyday or to reply on time. I can simply be myself and I hope you always feel the same with me.
+So before this birthday letter turns into a whole emotional essay (which it probably will 😭), I just wanted to remind you that if I ever had to make a list of the people I'm most grateful for, your name would always be somewhere right at the top.</p>`,
+`<p><b>Hello again Manu,</b></p><p>Hmm so nijam cheppalante probably we don't even remember half the moments we spent together, days chala fast ga vellipoyayi.
+I know life keeps changing, new places, new people, new responsibilities, eppudu ela untundo. But every time we talk, it somehow feels like nothing has changed at all. It's like we just click "resume" on a conversation we paused yesterday, even if weeks have gone by, kadaaa?
+I honestly love that about us.
+I hope we never lose that comfort. I hope years from now we'll still be sending each other random songs, things we discover, spiritual and healing conversations, laughing over something completely silly, random texts and many more lil things. I don't need us to talk every single day kani I just hope we never stop making space for each other. 
+And here's something I don't think I'll ever get tired of saying, thank you for being exactly who you are, THANK YOU FOR EXISTING and meeting me in this lifetime! Please don't ever stop smiling that beautiful smile, being kind even when the world isn't, or or or believing in the goodness that's naturally a part of you. That's the Manu I know, the Manu I admire, and the Manu I'll always be cheering for.
+Oka room full of people undachu who'll be cheering for you, nenu vallalo kanpiyakapovachu leda gurthundakapovachu neku, but I'll keep cheering for you not until i get tired but until you do all the things you wanna do and grow professionally, personally, spiritually and in all ways. You are so so capable and you deserve all the good things, happiness and best of everything. Wherever life takes us, I hope one thing never changes, that we'll always have this little corner in each other's lives where we can simply be ourselves.</p>`,
+`<p><b>Dear Manu,</b></p><p>
+    And finally, Happy birthday Sunshine! 🤍🌻
+
+    I pray that God always keeps you happy, healthy, protected, and surrounded by people who truly value you. May he continue to guide you, fill your life with peace, and remind you how deeply loved you are.
+Whenever you read this, whether it's today, months from now, or years later, I just hope you're happy. I hope you're at peace, smiling, and doing well. And even if that's not how you're feeling when you read this, I want you to remember this, it will all be alright papa! 
+And just know that there is one little creature out there who loves you so, so much. A little creature whose love for you will never fade, who will always adore you, who will always have the most genuine well wishes for you and who will always be happy seeing you happy. So if you ever have any doubts nee brain lo, please remember that there's one human who is always rooting for you, always praying for you, and always carrying you in her heart.
+We'll meet new people, get busy with our own lives and maybe there will be people you see every day, people you have hundreds of pictures with, and people who become a part of your daily routine.
+And then there's me.
+We don't even have okka proper picture together, which is honestly so funny to think about after everything we've shared. But if there's one thing I can promise you, it's that, you will always have a place with me.
+I hope you always know that you can come back to me. Whether it's 3am or 3pm, whether you want to tell me something exciting, vent about your day, cry, laugh, share neeku thattina random thought or simply send me a song, I will always be here. 
+You have so many wonderful people in your life and I'm genuinely happy that you do. But I hope you'll always keep a tiny corner for me in your heart, just as you'll always have one in mine. I may not always have the right words, and I may not be enough to fix everything, but I'll listen, I'll stay and I'll do my best to make you feel even a little lighter.
+Krishna loves you more than you can ever imagine and he is always with you, even on the days when you can't feel it. 
+Thank you for being one of the greatest blessings in my life. Please never stop being the beautiful person you are. The world is brighter because you're in it, and so is my life. No dishti!🧿
+
+Happy Birthday once again, fav human!🫂
+
+With all my love 🤍 </p>`];
+function o(i){tt.innerText=t[i];bb.innerHTML=x[i];m.style.display='flex';seen[i]=1;if(seen.every(Boolean))last.style.display='block';}
+</script></body></html>
